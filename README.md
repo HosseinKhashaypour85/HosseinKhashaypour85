@@ -72,9 +72,9 @@ I focus on clean architecture, reliability, and shipping thoughtful software peo
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,go,ts,nodejs,express,nextjs,react,tailwind,mysql,docker,git,githubactions,linux,postman&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,go,ts,nodejs,express,nextjs,react,tailwind,mysql,docker,git,githubactions,linux,postman&perline=8&theme=light" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,go,ts,nodejs,express,nextjs,react,tailwind,mysql,docker,git,githubactions,linux,postman&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Ckotlin%2Cgo%2Cts%2Cnodejs%2Cexpress%2Cnextjs%2Creact%2Ctailwind%2Cmysql%2Cdocker%2Cgit%2Cgithubactions%2Clinux%2Cpostman&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Ckotlin%2Cgo%2Cts%2Cnodejs%2Cexpress%2Cnextjs%2Creact%2Ctailwind%2Cmysql%2Cdocker%2Cgit%2Cgithubactions%2Clinux%2Cpostman&perline=8&theme=light" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=flutter%2Cdart%2Ckotlin%2Cgo%2Cts%2Cnodejs%2Cexpress%2Cnextjs%2Creact%2Ctailwind%2Cmysql%2Cdocker%2Cgit%2Cgithubactions%2Clinux%2Cpostman&perline=8&theme=dark" />
 </picture>
 
 </div>
