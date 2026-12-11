@@ -1,18 +1,103 @@
-# 💫 About Me:
-Hi My name is Hossein Khashaypour, and I am an experienced Flutter developer specializing in mobile application development. I have successfully completed various projects that showcase my skills and expertise in this field. In addition to mobile development, I am also a web developer with proficiency in HTML, CSS, and JavaScript. I have some experience with React as well and am continuously working to enhance my skills in this area. My goal is to create high-quality, user-friendly software that provides an exceptional experience for users.<br><br>حسین خشای پور هستم، برنامه‌نویس با تجربه در زمینه‌ی فلاتر و توسعه‌ی اپلیکیشن‌های موبایل. با طراحی و توسعه‌ی پروژه‌های متنوع و قابل‌قبول، توانسته‌ام توانایی‌های خود را در این حوزه به خوبی به نمایش بگذارم. علاوه بر این، در زمینه‌ی توسعه‌ی وب نیز فعالیت دارم و با تکنولوژی‌های HTML، CSS، و JavaScript آشنایی دارم. همچنین، تجربه‌ی کار با React را نیز دارم و در حال بهبود مهارت‌هایم در این حوزه هستم. هدف من، خلق نرم‌افزارهایی با کیفیت و کاربردی است که بتوانند تجربه‌ی بهتری را برای کاربران فراهم کنند.
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Hossein Khashaypour — Full-Stack & Mobile Software Engineer" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kh.hossein__) 
+<br />
+<br />
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=HosseinKhashaypour85&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=HosseinKhashaypour85&theme=blue_navy&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HosseinKhashaypour85&theme=blue_navy&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a href="http://hosseinkhashaypour.ir/">
+  <img src="https://img.shields.io/badge/Website-0f172a?style=flat-square&logo=googlechrome&logoColor=38bdf8" alt="Website" />
+</a>
+&nbsp;
+<a href="https://t.me/hossein_khashaypour">
+  <img src="https://img.shields.io/badge/Telegram-0f172a?style=flat-square&logo=telegram&logoColor=38bdf8" alt="Telegram" />
+</a>
+&nbsp;
+<a href="https://instagram.com/kh.hossein__">
+  <img src="https://img.shields.io/badge/Instagram-0f172a?style=flat-square&logo=instagram&logoColor=f472b6" alt="Instagram" />
+</a>
+&nbsp;
+<a href="mailto:hosseinkhashaypour.business@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=34d399" alt="Email" />
+</a>
 
----
-[![](https://visitcount.itsvg.in/api?id=HosseinKhashaypour85&icon=0&color=0)](https://visitcount.itsvg.in)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br />
+
+### About
+
+Software engineer specializing in **cross-platform mobile applications (Flutter)**, **high-performance backends (Go & TypeScript)**, and **modern web apps (Next.js / React)**.  
+I focus on clean architecture, reliability, and shipping thoughtful software people genuinely enjoy using.
+
+<br />
+
+### Featured Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HosseinKhashaypour85/payamban"><strong>🛡️ PayamBan Backend</strong></a><br />
+      <sub>Go backend powering an Android SMS spam &amp; ad-blocking shield with real-time filtering APIs.</sub><br /><br />
+      <code>Go</code> &nbsp;<code>REST API</code> &nbsp;<code>Security</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HosseinKhashaypour85/ad_blocker_flutter"><strong>📱 PayamBan Mobile</strong></a><br />
+      <sub>Flutter &amp; native Kotlin Android app that silently blocks promotional SMS and suspicious senders.</sub><br /><br />
+      <code>Flutter</code> &nbsp;<code>Dart</code> &nbsp;<code>Kotlin</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HosseinKhashaypour85/movie-platform-backend"><strong>🎬 Movie Platform API</strong></a><br />
+      <sub>Production-ready Go &amp; MySQL API foundation featuring JWT auth, IP rate limiting, security headers &amp; watch history.</sub><br /><br />
+      <code>Go</code> &nbsp;<code>MySQL</code> &nbsp;<code>JWT</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/HosseinKhashaypour85/agent-to"><strong>🤖 AI Agent Backend</strong></a><br />
+      <sub>Modular TypeScript &amp; Express backend for AI business chatbots, CRM workflows, sales automation &amp; WordPress plugin.</sub><br /><br />
+      <code>TypeScript</code> &nbsp;<code>Node.js</code> &nbsp;<code>Docker</code>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### Tech Stack
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,go,ts,nodejs,express,nextjs,react,tailwind,mysql,docker,git,githubactions,linux,postman&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,go,ts,nodejs,express,nextjs,react,tailwind,mysql,docker,git,githubactions,linux,postman&perline=8&theme=light" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=flutter,dart,kotlin,go,ts,nodejs,express,nextjs,react,tailwind,mysql,docker,git,githubactions,linux,postman&perline=8&theme=dark" />
+</picture>
+
+</div>
+
+<br />
+
+### Activity & Languages
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HosseinKhashaypour85/HosseinKhashaypour85/output/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HosseinKhashaypour85/HosseinKhashaypour85/output/stats-light.svg" />
+  <img alt="GitHub Activity & Core Languages" src="https://raw.githubusercontent.com/HosseinKhashaypour85/HosseinKhashaypour85/output/stats-dark.svg" width="100%" />
+</picture>
+
+<br />
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HosseinKhashaypour85/HosseinKhashaypour85/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HosseinKhashaypour85/HosseinKhashaypour85/output/snake-light.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/HosseinKhashaypour85/HosseinKhashaypour85/output/snake-dark.svg" width="100%" />
+</picture>
+
+</div>
